@@ -5,8 +5,8 @@ authors = []
 telemetry = false
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.discount-card-processor]
+path = "contracts/discount-card-processor.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
